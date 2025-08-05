@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>रक्षा बंधन की शुभकामनाएँ</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            background: linear-gradient(to bottom, #ffecd2 0%, #fcb69f 100%);
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        .container {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        h1 {
+            color: #d9534f;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            animation: fadeInDown 1s;
+        }
+        #greetingMessage {
+            color: #c9302c;
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-top: 20px;
+            animation: zoomIn 1s;
+        }
+        img.rakhi-gif {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .input-container {
+            margin-top: 30px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: calc(100% - 22px);
+            border: 2px solid #f0ad4e;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+        .button-container {
+            margin-top: 20px;
+        }
+        button {
+            background-color: #5cb85c;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.2em;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        button:hover {
+            background-color: #449d44;
+        }
+        #share-button img {
+            width: 24px;
+            height: 24px;
+            margin-right: 10px;
+            margin-top: 0;
+        }
+
+        /* Firecracker styles */
+        .firecracker {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #ffcc00;
+            border-radius: 50%;
+            animation: explode 0.5s ease-out forwards;
+        }
+
+        @keyframes explode {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(30);
+                opacity: 0;
+            }
+        }
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="main-heading">रक्षा बंधन की शुभकामनाएँ</h1>
+        <div id="greetingMessage"></div>
+
+        <!-- महत्वपूर्ण: अपनी 'giphy.gif' फ़ाइल को इस HTML फ़ाइल के साथ同じ फ़ोल्डर में रखें -->
+        <!-- या फिर 'src' में अपनी GIF का पूरा URL डालें -->
+        <img src="giphy.gif" alt="Happy Raksha Bandhan GIF" class="rakhi-gif">
+
+        <div class="input-container">
+            <input type="text" id="senderName" placeholder="यहाँ अपना नाम लिखें...">
+        </div>
+
+        <div class="button-container">
+            <button id="generate-link-button">लिंक बनाएं</button>
+            <button id="share-button" style="display: none;">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTIyLjQ2IDEwLjI5Yy01LjA0LTEuMjUtMTEuNjctMi40Mi0xMy4zNy0uMi0uNzEuOS0uNDUgMS45My4zIDEuNTkgMS42OC0uNzQgNS4xNi0uNDIgMy45IDIuMjctLjgyIDEuNzQtNS42MyAxLjMzLTYuODYtMS40My0xLjcyLTQuMDMgMy4xOC01Ljc3IDYuMjgtMy4yNSAyLjcwLTEuMzYgNC4wOS0uNTQgNS4xOC4zMy40NS45My41NCAxLjQxLjMtLjgxLS4yOS01LjM2LTEuNzktNS4zNi0zLjU2IDAtLjUuMTQtLjk5LjM4LTEuNDEtMS40Ny0uMi0yLjktLjQzLTQuMjQtMS4zOWEuNTguNTggMCAwMC0uMjgtLjAxYy0uNTggMS42LS4xOCAzLjM3LjkgNC41My0xLjEzIDAtMS4yMy0xLjM5LTEuODUtMS4wOC0uNC4xOC0uNDIgMS4wOC4wOCAxbDQuNzIgNi44Yy4yMS4zMS41Ny40OC45NC40OGg1Yy40MSAwIC43OC0uMjUgLjk0LS42NGwzLjU1LTYuOTJjLjM0LS42Ny0uMDUtMS40OC0uNzYtMS42NnoiLz48L3N2Zz4=" alt="WhatsApp Logo">
+                WhatsApp पर शेयर करें
+            </button>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const name = urlParams.get('name');
+
+            if (name) {
+                const greetingMessage = document.getElementById('greetingMessage');
+                greetingMessage.textContent = ` ${decodeURIComponent(name)} की तरफ से रक्षा बंधन की शुभकामनाएँ!`;
+                document.getElementById('main-heading').textContent = `Happy Raksha Bandhan`;
+                document.getElementById('generate-link-button').style.display = 'none';
+
+                // Firecracker effect
+                for (let i = 0; i < 30; i++) {
+                    createFirecracker();
+                }
+            }
+        };
+
+        document.getElementById('generate-link-button').addEventListener('click', function() {
+            const senderName = document.getElementById('senderName').value;
+            if (senderName.trim() === "") {
+                alert("कृपया अपना नाम दर्ज करें!");
+                return;
+            }
+            const currentUrl = window.location.href.split('?')[0];
+            const newUrl = `${currentUrl}?name=${encodeURIComponent(senderName)}`;
+
+            document.getElementById('generate-link-button').style.display = 'none';
+            const shareButton = document.getElementById('share-button');
+            shareButton.style.display = 'inline-flex';
+            shareButton.setAttribute('data-link', newUrl);
+        });
+
+        document.getElementById('share-button').addEventListener('click', function() {
+            const linkToShare = this.getAttribute('data-link');
+            const senderName = document.getElementById('senderName').value;
+            const message = `आपको ${senderName} की तरफ से रक्षा बंधन की हार्दिक शुभकामनाएँ! शुभकामनाएँ देखने के लिए इस लिंक पर क्लिक करें: ${linkToShare}`;
+
+            if (navigator.share) {
+                navigator.share({
+                    title: 'रक्षा बंधन की शुभकामनाएँ',
+                    text: message,
+                    url: linkToShare
+                }).then(() => {
+                    console.log('Thanks for sharing!');
+                }).catch(console.error);
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            }
+        });
+
+        function createFirecracker() {
+            const firecracker = document.createElement('div');
+            firecracker.className = 'firecracker';
+            document.body.appendChild(firecracker);
+
+            const x = Math.random() * window.innerWidth;
+            const y = Math.random() * window.innerHeight;
+
+            firecracker.style.left = `${x}px`;
+            firecracker.style.top = `${y}px`;
+
+            setTimeout(() => {
+                firecracker.remove();
+            }, 500);
+        }
+    </script>
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : '649ce2ee8950a65304594c85a347039f',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/649ce2ee8950a65304594c85a347039f/invoke.js"></script>
